@@ -156,6 +156,12 @@ window.OLYMPOS_I18N = (() => {
         wordmarkSrc: 'assets/img/brand/payment/iyzico-ile-ode-white-horizontal.svg'
       },
       breadcrumbAria: 'Sayfa izi',
+      viewer3d: {
+        start: '3D incele', front: 'Ön', back: 'Arka', open: 'Aç', close: 'Kapat', zoomIn: 'Yakınlaştır', zoomOut: 'Uzaklaştır',
+        loading: '3D model yükleniyor', hint: 'Çevirmek için sürükleyin',
+        aria: 'Ürünün döndürülebilir 3D görünümü. Ok tuşlarıyla çevirin, artı ve eksi ile yakınlaştırın.',
+        error: '3D görünüm açılamadı. Fotoğraflara aşağıdan bakabilirsiniz.'
+      },
       product: {
         addToCart: 'Sepete Ekle', viewProductAria: '{name} ürününü görüntüle', imageAria: 'Görsel {n}',
         material: 'Malzeme', size: 'Ölçü', slots: 'Bölmeler', decreaseAria: 'Azalt', increaseAria: 'Artır',
@@ -418,6 +424,12 @@ window.OLYMPOS_I18N = (() => {
         wordmarkSrc: 'assets/img/brand/payment/pay-with-iyzico-white-horizontal.svg'
       },
       breadcrumbAria: 'Breadcrumb',
+      viewer3d: {
+        start: 'View in 3D', front: 'Front', back: 'Back', open: 'Open', close: 'Close', zoomIn: 'Zoom in', zoomOut: 'Zoom out',
+        loading: 'Loading 3D model', hint: 'Drag to rotate',
+        aria: 'Rotatable 3D view of the product. Turn with the arrow keys, zoom with plus and minus.',
+        error: 'The 3D view could not be opened. The photos are below.'
+      },
       product: {
         addToCart: 'Add to Cart', viewProductAria: 'View {name}', imageAria: 'Image {n}',
         material: 'Material', size: 'Size', slots: 'Slots', decreaseAria: 'Decrease', increaseAria: 'Increase',
@@ -680,6 +692,12 @@ window.OLYMPOS_I18N = (() => {
         wordmarkSrc: 'assets/img/brand/payment/pay-with-iyzico-white-horizontal.svg'
       },
       breadcrumbAria: 'Breadcrumb',
+      viewer3d: {
+        start: 'In 3D ansehen', front: 'Vorne', back: 'Hinten', open: 'Öffnen', close: 'Schließen', zoomIn: 'Vergrößern', zoomOut: 'Verkleinern',
+        loading: '3D-Modell wird geladen', hint: 'Zum Drehen ziehen',
+        aria: 'Drehbare 3D-Ansicht des Produkts. Mit den Pfeiltasten drehen, mit Plus und Minus zoomen.',
+        error: 'Die 3D-Ansicht konnte nicht geöffnet werden. Die Fotos finden Sie unten.'
+      },
       product: {
         addToCart: 'In den Warenkorb', viewProductAria: '{name} ansehen', imageAria: 'Bild {n}',
         material: 'Material', size: 'Größe', slots: 'Fächer', decreaseAria: 'Verringern', increaseAria: 'Erhöhen',

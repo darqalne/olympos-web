@@ -918,3 +918,35 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   background: none; border: none; cursor: pointer; padding: 0; margin-bottom: 1.25rem;
 }
 .iyzico-back-link:hover { color: var(--umber-800); }
+
+/* ---------- 3D product view ---------- */
+.v3d { position: absolute; inset: 0; overflow: hidden; background: #17100b; z-index: 2; }
+.v3d[hidden] { display: none; }
+.v3d-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; transition: opacity .6s ease; cursor: grab; touch-action: pan-y; -webkit-user-select: none; user-select: none; outline: none; }
+.v3d.on .v3d-canvas { opacity: 1; }
+.v3d.held .v3d-canvas { cursor: grabbing; }
+.v3d-canvas:focus-visible { box-shadow: inset 0 0 0 2px var(--saffron-light); }
+.v3d-wait { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; color: var(--parchment); font-size: .85rem; transition: opacity .4s ease; pointer-events: none; text-align: center; padding: 0 2rem; }
+.v3d-wait i { width: 30px; height: 30px; border-radius: 50%; border: 1.5px solid rgba(237, 225, 200, .25); border-top-color: var(--saffron-light); animation: v3d-spin .9s linear infinite; }
+.v3d.on .v3d-wait { opacity: 0; }
+.v3d.bad .v3d-wait i, .v3d.bad .v3d-bar, .v3d.bad .v3d-hint { display: none; }
+@keyframes v3d-spin { to { transform: rotate(360deg); } }
+.v3d-hint { position: absolute; left: 0; right: 0; bottom: 4.6rem; text-align: center; color: var(--parchment); font-size: .82rem; opacity: 0; transition: opacity .5s ease; pointer-events: none; text-shadow: 0 1px 6px rgba(0, 0, 0, .7); }
+.v3d.on .v3d-hint { opacity: .85; }
+.v3d.on .v3d-hint.gone { opacity: 0; }
+.v3d-bar { position: absolute; left: 0; right: 0; bottom: 1.1rem; display: flex; justify-content: center; gap: .5rem; opacity: 0; transition: opacity .5s ease; pointer-events: none; padding: 0 .75rem; }
+.v3d.on .v3d-bar { opacity: 1; }
+.v3d.on .v3d-btn { pointer-events: auto; }
+.v3d-btn { min-width: 44px; height: 44px; padding: 0 1rem; display: inline-flex; align-items: center; justify-content: center; border-radius: 2px; font-family: var(--font-body); font-size: .85rem; color: var(--cream); background: rgba(36, 24, 17, .72); border: 1px solid rgba(237, 225, 200, .22); cursor: pointer; transition: background-color .25s ease, border-color .25s ease, transform .25s var(--ease-spring); }
+.v3d-btn:hover { background: rgba(74, 51, 32, .85); border-color: rgba(237, 225, 200, .45); }
+.v3d-btn:active { transform: scale(.96); }
+.v3d-btn:focus-visible { outline: 2px solid var(--saffron-light); outline-offset: 2px; }
+.v3d-sq { width: 44px; padding: 0; }
+.v3d-open { position: absolute; right: 1rem; bottom: 1rem; z-index: 1; height: 46px; padding: 0 1.1rem 0 .9rem; display: inline-flex; align-items: center; gap: .6rem; border-radius: 2px; color: var(--cream-2); background: rgba(36, 24, 17, .78); border: 1px solid rgba(227, 177, 92, .55); font-family: var(--font-body); font-size: .92rem; cursor: pointer; transition: background-color .25s ease, border-color .25s ease, transform .25s var(--ease-spring); }
+.v3d-open:hover { background: var(--umber-700); border-color: var(--saffron-light); }
+.v3d-open:active { transform: scale(.97); }
+.v3d-open:focus-visible { outline: 2px solid var(--saffron-light); outline-offset: 2px; }
+.v3d-open svg { color: var(--saffron-light); }
+.gallery-thumb-3d { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .35rem; background: var(--umber-900); color: var(--parchment); font-size: .82rem; opacity: .85; aspect-ratio: 4 / 5; }
+.gallery-thumb-3d svg { color: var(--saffron-light); }
+@media (prefers-reduced-motion: reduce) { .v3d-canvas, .v3d-hint, .v3d-bar { transition: none; } .v3d-wait i { animation-duration: 2.4s; } }

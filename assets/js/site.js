@@ -605,6 +605,72 @@ const OLYMPOS = (() => {
     render();
   }
 
+  /* ---------------- product gallery: close-ups + 3D view ---------------- */
+  // close-ups that belong to the four pieces; shown after the pictures
+  // kept in Firestore, so the admin panel stays in charge of those
+  const GALLERY_CLOSEUPS = {
+    original: ['original-6', 'original-7'],
+    eclipse: ['eclipse-7'],
+    flare: ['flare-3', 'flare-4', 'flare-5', 'flare-6'],
+    classy: ['classy-4', 'classy-5', 'classy-6', 'classy-7']
+  };
+  const PRODUCTS_3D = ['original', 'eclipse', 'flare', 'classy'];
+
+  function galleryImages(p) {
+    const extra = (GALLERY_CLOSEUPS[p.id] || []).map(n => `assets/img/products/${n}.jpg`);
+    return [...p.images, ...extra.filter(src => !p.images.includes(src))];
+  }
+
+  let view3d = null;
+  function close3D() {
+    if (!view3d) return;
+    view3d.api.destroy();
+    view3d.el.remove();
+    view3d = null;
+    const open = document.querySelector('.v3d-open');
+    if (open) open.hidden = false;
+  }
+
+  function paint3D(p, mainImg, thumbsWrap) {
+    const t = window.OLYMPOS_I18N.t;
+    const frame = mainImg && mainImg.parentElement;
+    if (!frame || !thumbsWrap) return;
+    if (view3d && view3d.id !== p.id) close3D();
+    frame.querySelector('.v3d-open')?.remove();
+    if (!PRODUCTS_3D.includes(p.id) || !window.OLYMPOS3D || !window.OLYMPOS3D.supported()) return;
+
+    const icon = size => `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 7.5 17 10v5l-5 2.5L7 15v-5l5-2.5Z"/><path d="m7 10 5 2.5 5-2.5M12 12.5v5"/><path d="M3.2 9.5A9.5 9.5 0 0 1 20 7M20.8 14.5A9.5 9.5 0 0 1 4 17" stroke-linecap="round"/><path d="M20.3 3.5V7h-3.5M3.7 20.5V17h3.5" stroke-linecap="round"/></svg>`;
+    const open = document.createElement('button');
+    open.type = 'button';
+    open.className = 'v3d-open';
+    open.innerHTML = `${icon(22)}<span>${t('viewer3d.start')}</span>`;
+    frame.appendChild(open);
+
+    const thumb = document.createElement('button');
+    thumb.type = 'button';
+    thumb.className = 'gallery-thumb gallery-thumb-3d';
+    thumb.setAttribute('aria-label', t('viewer3d.start'));
+    thumb.innerHTML = `${icon(30)}<span>3D</span>`;
+    thumbsWrap.appendChild(thumb);
+
+    const mark = () => {
+      thumbsWrap.querySelectorAll('.gallery-thumb').forEach(b => b.classList.toggle('active', b === thumb));
+      open.hidden = true;
+    };
+    const start = () => {
+      if (view3d) return;
+      const el = document.createElement('div');
+      frame.appendChild(el);
+      try {
+        view3d = { id: p.id, el, api: window.OLYMPOS3D.mount(el, { id: p.id, t }) };
+        mark();
+      } catch (e) { el.remove(); open.remove(); thumb.remove(); }
+    };
+    open.addEventListener('click', start);
+    thumb.addEventListener('click', start);
+    if (view3d) { view3d.api.words(); mark(); }      // language switched while the 3D view is open
+  }
+
   /* ---------------- product detail (urun) ---------------- */
   let productDetailId = null;
   function paintProductDetail() {
@@ -646,12 +712,14 @@ const OLYMPOS = (() => {
     const imgPos = p.imagePosition || 'center';
     if (mainImg) { mainImg.src = p.images[0]; mainImg.style.objectPosition = imgPos; }
     if (thumbsWrap) {
-      thumbsWrap.innerHTML = p.images.map((src, i) => `
+      const images = galleryImages(p);
+      thumbsWrap.innerHTML = images.map((src, i) => `
         <button class="gallery-thumb ${i === 0 ? 'active' : ''}" data-src="${src}" aria-label="${window.OLYMPOS_I18N.t('product.imageAria', { n: i + 1 })}">
           <img src="${src}" alt="${p.name} detay ${i + 1}" width="120" height="150" style="width:100%; height:100%; object-fit:cover; object-position:${imgPos};">
         </button>`).join('');
       thumbsWrap.querySelectorAll('.gallery-thumb').forEach(btn => {
         btn.addEventListener('click', () => {
+          close3D();
           thumbsWrap.querySelectorAll('.gallery-thumb').forEach(b => b.classList.remove('active'));
           btn.classList.add('active');
           if (mainImg) {
@@ -661,6 +729,8 @@ const OLYMPOS = (() => {
         });
       });
     }
+
+    paint3D(p, mainImg, thumbsWrap);
 
     // breadcrumb
     document.querySelectorAll('[data-field="breadcrumb"]').forEach(el => el.textContent = p.name);
