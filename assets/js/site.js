@@ -881,12 +881,15 @@ const OLYMPOS = (() => {
     const badge = document.getElementById('hero-video-badge');
     const scrim = document.getElementById('hero-video-scrim');
     const content = document.getElementById('hero-content');
-    video.addEventListener('ended', () => {
+    const finish = () => {
       video.classList.add('is-hidden');
       if (badge) badge.classList.add('is-hidden');
       if (scrim) scrim.classList.add('is-hidden');
       if (content) content.classList.add('is-visible');
-    });
+    };
+    video.addEventListener('ended', finish);
+    // over (or refused by the browser) before this listener was attached
+    if (video.ended || video.dataset.blocked) finish();
   }
 
   // pages with their own inline script that reads products/cart at

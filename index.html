@@ -134,10 +134,35 @@
 <main id="main">
 
   <!-- HERO -->
-  <section class="hero-dark">
-    <video id="hero-video" class="hero-bg-video" autoplay muted playsinline preload="auto" poster="assets/video/olympos-handmade-poster.jpg" aria-hidden="true">
-      <source src="assets/video/olympos-handmade.mp4" type="video/mp4">
-    </video>
+  <section class="hero-dark hero-film">
+    <video id="hero-video" class="hero-bg-video" autoplay muted playsinline preload="auto" aria-hidden="true"></video>
+    <script>
+      /* upright phones and tablets get the 9:16 cut, everything else the
+         16:9 one — chosen before anything downloads. Both cuts share the
+         same timeline, so turning the device carries on at the same moment. */
+      (function () {
+        var video = document.getElementById('hero-video');
+        var upright = window.matchMedia('(max-width: 1023px) and (orientation: portrait)');
+        function pick() {
+          var clip = 'assets/video/' + (upright.matches ? 'olympos-handmade-dikey' : 'olympos-handmade');
+          if (video.dataset.clip === clip || video.ended) return;
+          var at = video.dataset.clip ? video.currentTime : 0;
+          video.dataset.clip = clip;
+          video.poster = clip + '-poster.jpg';
+          video.src = clip + '.mp4';
+          if (at) video.addEventListener('loadedmetadata', function () { video.currentTime = at; }, { once: true });
+          var started = video.play();
+          /* autoplay refused (e.g. iPhone low power mode): hand over to the text at once */
+          if (started) started.catch(function (e) {
+            if (e.name !== 'NotAllowedError') return;
+            video.dataset.blocked = '1';
+            video.dispatchEvent(new Event('ended'));
+          });
+        }
+        pick();
+        if (upright.addEventListener) upright.addEventListener('change', pick);
+      })();
+    </script>
     <div id="hero-video-scrim" class="hero-video-scrim" aria-hidden="true"></div>
     <div id="hero-video-badge" class="hero-video-badge">
       <span class="hero-video-dot"></span><span data-i18n="home.videoBadge">El Yapımı — Tanıtım</span>

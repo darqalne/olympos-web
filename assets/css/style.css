@@ -367,20 +367,28 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   display: block;
 }
 
-/* phones + tablets: pin the video to the top of the section at a
-   center-cropped ~256:225 box — object-fit:cover on that ratio crops
-   exactly 18% off each side (full height, no vertical crop) leaving
-   the center 64% where the animated text lives. A flat, light brown
-   tint replaces the desktop vignette. The bordered medallion swaps
-   for the rotated silhouette here. */
+/* phones + tablets: the video fills the whole section, exactly like on
+   desktop. The section is as tall as the 9:16 cut is at this width, but
+   never taller than the screen below the header (8.25rem), and the text
+   that follows sits centered in that same box, so nothing jumps when the
+   video hands over. The bordered medallion swaps for the rotated
+   silhouette here. */
 @media (max-width: 1023px) {
-  .hero-bg-video {
-    top: 0; left: 0; right: 0; bottom: auto;
-    height: auto;
-    aspect-ratio: 256/225;
-    object-fit: cover;
-    background: var(--umber-900);
+  .hero-film {
+    display: flex;
+    flex-direction: column;
+    min-height: min(177.78vw, calc(100vh - 8.25rem));
+    min-height: min(177.78vw, calc(100svh - 8.25rem));
   }
+  .hero-film .hero-content {
+    flex: 1 0 auto;
+    width: 100%;
+    align-content: center;
+    /* even, so the text and both buttons still fit a short phone screen */
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+  }
+  .hero-bg-video { background: var(--umber-900); }
   /* !important: Tailwind's CDN build injects its utility stylesheet
      after this file, so its own .flex{display:flex} on this same
      element (same specificity) was winning the tie and keeping the
@@ -396,8 +404,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     pointer-events: none;
     overflow: hidden;
   }
+  /* no text over the video here: only the badge needs a little shade */
   .hero-video-scrim {
-    background: rgba(74,51,32,0.22);
+    background: linear-gradient(180deg, rgba(24,16,10,.42) 0%, rgba(24,16,10,0) 20%, rgba(24,16,10,0) 86%, rgba(24,16,10,.30) 100%);
   }
 }
 
