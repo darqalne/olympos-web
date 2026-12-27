@@ -25,7 +25,7 @@ const OLYMPOS = (() => {
       material: '%100 dana derisi',
       slots: '4 kart bölmesi, 1 gizli bölme',
       tagline: 'Olympos silüetini taşıyan imza kesim',
-      description: 'Koleksiyonun ilk parçası. Tek parça bitkisel tabaklanmış dana derisinden kesilir; ön yüzdeki dağ formundaki negatif kesim, altındaki hardal sarısı deriyi ortaya çıkarır. Elde dikilir, elde kenar boyanır.',
+      description: 'Koleksiyonun ilk parçası. Tek parça bitkisel tabaklanmış dana derisinden kesilir; ön yüzdeki dağ formundaki negatif kesim, altındaki hardal sarısı deriyi ortaya çıkarır. Elde dikilir, kenarları elde parlatılır.',
       badge: 'Çok Satan',
       images: [
         'assets/img/products/original-1.jpg',

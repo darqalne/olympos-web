@@ -83,13 +83,13 @@ window.OLYMPOS_I18N = (() => {
         name: 'Original', categoryLabel: 'Cardholders', color: 'Black / Mustard Yellow',
         size: '7.5 × 10.5 cm', material: '100% cowhide', slots: '4 card slots, 1 hidden pocket',
         tagline: 'The signature cut carrying the Olympos silhouette', badge: 'Bestseller',
-        description: "The collection's first piece. Cut from a single piece of vegetable-tanned cowhide; the mountain-shaped negative cut on the front reveals the mustard-yellow leather beneath. Hand-stitched, hand-painted edges."
+        description: "The collection's first piece. Cut from a single piece of vegetable-tanned cowhide; the mountain-shaped negative cut on the front reveals the mustard-yellow leather beneath. Hand-stitched, hand-burnished edges."
       },
       de: {
         name: 'Original', categoryLabel: 'Kartenetuis', color: 'Schwarz / Senfgelb',
         size: '7,5 × 10,5 cm', material: '100% Rindsleder', slots: '4 Kartenfächer, 1 verstecktes Fach',
         tagline: 'Der Signatur-Schnitt im Olympos-Silhouettenstil', badge: 'Bestseller',
-        description: 'Das erste Stück der Kollektion. Aus einem einzigen Stück pflanzlich gegerbtem Rindsleder geschnitten; der bergförmige Negativschnitt auf der Vorderseite gibt das senfgelbe Leder darunter frei. Handgenäht, Kanten von Hand gefärbt.'
+        description: 'Das erste Stück der Kollektion. Aus einem einzigen Stück pflanzlich gegerbtem Rindsleder geschnitten; der bergförmige Negativschnitt auf der Vorderseite gibt das senfgelbe Leder darunter frei. Handgenäht, Kanten von Hand poliert.'
       }
     },
     eclipse: {
@@ -166,7 +166,7 @@ window.OLYMPOS_I18N = (() => {
         addToCart: 'Sepete Ekle', viewProductAria: '{name} ürününü görüntüle', imageAria: 'Görsel {n}',
         material: 'Malzeme', size: 'Ölçü', slots: 'Bölmeler', decreaseAria: 'Azalt', increaseAria: 'Artır',
         stockNote: 'Stokta — 2-4 iş günü içinde kargoya verilir.',
-        detailTitle: 'Ürün Detayı', detailText: 'Kalıp elde kesilir, kenarlar elle boyanır ve cilalanır. Dikişler mumlu iplikle, saddle-stitch tekniğiyle atılır. Doğal deri olduğu için desen ve tonda hafif farklılıklar olabilir — bu bir kusur değil, deriye özgü bir imzadır.',
+        detailTitle: 'Ürün Detayı', detailText: 'Kalıp elde kesilir, kenarlar boya kullanılmadan, şeffaf kremle elde parlatılır. Dikişler mumlu iplikle, saddle-stitch tekniğiyle atılır. Doğal deri olduğu için desen ve tonda hafif farklılıklar olabilir — bu bir kusur değil, deriye özgü bir imzadır.',
         careTitle: 'Bakım Önerileri', careText: 'Sudan ve doğrudan güneş ışığından koruyun. Yumuşak kuru bir bezle silin, 3-6 ayda bir renksiz deri bakım kremi uygulayın. Zamanla oluşan patina, derinin doğal olgunlaşmasıdır.',
         shippingTitle: 'Kargo & İade', shippingText: 'Siparişler 2-4 iş günü içinde kargoya teslim edilir. Kullanılmamış ürünlerde teslimattan itibaren 14 gün içinde iade hakkınız vardır.',
         relatedEyebrow: 'Birlikte İyi Gider', relatedTitle: 'Benzer Parçalar'
@@ -178,7 +178,7 @@ window.OLYMPOS_I18N = (() => {
         trustHandstitch: 'Elde Dikim & Kesim', trustMadeIn: 'Türkiye\'de Üretim', trustGift: 'Özenli Hediye Paketi',
         featuredEyebrow: 'Koleksiyon', featuredTitle: 'Öne Çıkan Parçalar', allProducts: 'Tüm Ürünler',
         craftEyebrow: 'Atölyeden', craftTitleHtml: 'Her dikiş,<br>elle atılır.',
-        craftText: "Kalıp kesiminden kenar boyamaya, mumlu iplikle atılan saddle stitch dikişe kadar her adım İzmir'deki atölyemizde, tek tek elden geçer.",
+        craftText: "Kalıp kesiminden kenar parlatmaya, mumlu iplikle atılan saddle stitch dikişe kadar her adım İzmir'deki atölyemizde, tek tek elden geçer.",
         craftCta: 'Hikayemizi Okuyun', moodHandle: '@olymposleather', moodContact: 'Bize Ulaşın',
         newsletterEyebrow: 'Bültenimize Katılın', newsletterTitle: 'Yeni koleksiyonlardan ilk siz haberdar olun',
         newsletterPlaceholder: 'E-posta adresiniz', newsletterSubmit: 'Abone Ol', newsletterToast: 'Abone oldunuz — teşekkürler.',
@@ -186,7 +186,7 @@ window.OLYMPOS_I18N = (() => {
       },
       shop: {
         eyebrow: 'Tüm Ürünler', title: 'Mağaza',
-        subtitle: 'Her parça tek bir deri postundan kesilir, elde dikilir ve elde kenar boyanır. Doğal deri olduğu için desende hafif renk farkları görülebilir.',
+        subtitle: 'Her parça tek bir deri postundan kesilir, elde dikilir ve kenarları elde parlatılır. Doğal deri olduğu için desende hafif renk farkları görülebilir.',
         filterAll: 'Tümü', filterKartlik: 'Kartlık', filterCuzdan: 'Cüzdan', filterGroupAria: 'Kategori filtrele',
         sortAria: 'Sırala', sortFeatured: 'Öne Çıkanlar', sortPriceAsc: 'Fiyat: Düşükten Yükseğe', sortPriceDesc: 'Fiyat: Yüksekten Düşüğe', sortName: 'İsim: A–Z',
         resultCount: '{n} ürün'
@@ -196,7 +196,7 @@ window.OLYMPOS_I18N = (() => {
         heroText: 'Olympos, Antalya kıyılarındaki antik kentin adını taşır — zamana direnen taşlar gibi, zamana direnen deri işçiliği için.',
         originEyebrow: 'Başlangıç', originTitle: 'Bir isim, iki anlam taşır.',
         originP1: 'Olympos, Likya kıyısında, dağın eteğinden denize uzanan antik bir kent. Kesme taşları bugün de ayakta — ustalıkla işlenmiş her yüzey, zamana rağmen duruyor.',
-        originP2: 'Biz de aynı sabrı deriye uyguluyoruz: kalıptan kesime, dikişten kenar boyamaya kadar her adım elden geçiyor. Seri üretim hızının değil, zanaatkârın elinin izini taşıyan parçalar üretiyoruz.',
+        originP2: 'Biz de aynı sabrı deriye uyguluyoruz: kalıptan kesime, dikişten kenar parlatmaya kadar her adım elden geçiyor. Seri üretim hızının değil, zanaatkârın elinin izini taşıyan parçalar üretiyoruz.',
         valuesEyebrow: 'Değerlerimiz', valuesTitle: 'Neye Değer Veriyoruz',
         craftTitle: 'El İşçiliği', craftText: 'Her kalıp elle kesilir, her dikiş mumlu iplikle elle atılır. Makine dikişi kullanmıyoruz.',
         leatherTitle: 'Seçilmiş Deri', leatherText: 'Yalnızca tam tane (full-grain) %100 dana derisi kullanıyoruz — dayanıklı, nefes alan, zamanla güzelleşen.',
@@ -204,7 +204,7 @@ window.OLYMPOS_I18N = (() => {
         processQuote: '"Bir kartlık bizim elimizden kaç dakikada değil, kaç yıl taşınacağı düşünülerek çıkar."',
         cutTitle: 'Kesim', cutText: 'Her kalıp, deri postundaki en kaliteli bölgeden elle seçilir ve kesilir.',
         stitchTitle: 'Dikiş', stitchText: 'Saddle-stitch tekniğiyle, iki iğneyle karşılıklı atılan mumlu iplik dikişi.',
-        edgeTitle: 'Kenar', edgeText: 'Kenarlar zımparalanır, elle boyanır ve cilalanarak pürüzsüz hale getirilir.',
+        edgeTitle: 'Kenar', edgeText: 'Kenarlar zımparalanır, boya kullanılmadan şeffaf kremle elde parlatılarak pürüzsüz hale getirilir.',
         checkTitle: 'Kontrol', checkText: 'Kargoya çıkmadan önce her parça elden geçirilerek tek tek kontrol edilir.',
         ctaEyebrow: 'Koleksiyon', ctaTitle: 'Elinizde taşıyarak tanıyın', ctaButton: 'Mağazaya Git'
       },
@@ -221,7 +221,7 @@ window.OLYMPOS_I18N = (() => {
       faq: {
         eyebrow: 'Yardım', title: 'Sıkça Sorulan Sorular', subtitle: 'Malzeme, kargo, iade ve bakım hakkında en çok sorulan sorular.',
         q1: 'Ürünleriniz hangi malzemeden ve nasıl üretiliyor?',
-        a1: 'Her parça %100 dana derisinden, tek bir posttan elle kesilir. Kalıp elde kesilir, kenarlar elle boyanır ve cilalanır; dikişler mumlu iplikle, saddle-stitch tekniğiyle atılır. Doğal deri olduğu için desen ve tonda hafif farklılıklar olabilir — bu bir kusur değil, deriye özgü bir imzadır.',
+        a1: 'Her parça %100 dana derisinden, tek bir posttan elle kesilir. Kalıp elde kesilir, kenarlar boya kullanılmadan, şeffaf kremle elde parlatılır; dikişler mumlu iplikle, saddle-stitch tekniğiyle atılır. Doğal deri olduğu için desen ve tonda hafif farklılıklar olabilir — bu bir kusur değil, deriye özgü bir imzadır.',
         q2: 'Kargo süresi ne kadar sürer?', a2: 'Siparişler 2-4 iş günü içinde kargoya teslim edilir. Kargo ücreti ödeme adımında hesaplanır ve gösterilir.',
         q3: 'İade hakkım var mı?', a3: 'Kullanılmamış ürünlerde teslimattan itibaren 14 gün içinde iade hakkınız vardır.',
         q4: 'Deri ürünlerimin bakımını nasıl yapmalıyım?', a4: 'Sudan ve doğrudan güneş ışığından koruyun. Yumuşak kuru bir bezle silin, 3-6 ayda bir renksiz deri bakım kremi uygulayın. Zamanla oluşan patina, derinin doğal olgunlaşmasıdır.',
@@ -434,7 +434,7 @@ window.OLYMPOS_I18N = (() => {
         addToCart: 'Add to Cart', viewProductAria: 'View {name}', imageAria: 'Image {n}',
         material: 'Material', size: 'Size', slots: 'Slots', decreaseAria: 'Decrease', increaseAria: 'Increase',
         stockNote: 'In stock — ships within 2-4 business days.',
-        detailTitle: 'Product Details', detailText: 'The pattern is hand-cut, edges hand-painted and burnished. Seams are hand-stitched with waxed thread using the saddle-stitch technique. Because it’s natural leather, slight variations in grain and tone can occur — not a flaw, but a signature of the hide.',
+        detailTitle: 'Product Details', detailText: 'The pattern is hand-cut, edges burnished by hand with a clear cream, not painted. Seams are hand-stitched with waxed thread using the saddle-stitch technique. Because it’s natural leather, slight variations in grain and tone can occur — not a flaw, but a signature of the hide.',
         careTitle: 'Care Instructions', careText: 'Keep away from water and direct sunlight. Wipe with a soft, dry cloth and apply a colorless leather conditioner every 3-6 months. The patina that develops over time is the leather naturally maturing.',
         shippingTitle: 'Shipping & Returns', shippingText: 'Orders ship within 2-4 business days. Unused items can be returned within 14 days of delivery.',
         relatedEyebrow: 'Pairs Well With', relatedTitle: 'Similar Pieces'
@@ -446,7 +446,7 @@ window.OLYMPOS_I18N = (() => {
         trustHandstitch: 'Hand-Stitched & Cut', trustMadeIn: 'Made in Turkey', trustGift: 'Thoughtful Gift Wrapping',
         featuredEyebrow: 'Collection', featuredTitle: 'Featured Pieces', allProducts: 'All Products',
         craftEyebrow: 'From the Workshop', craftTitleHtml: 'Every stitch,<br>by hand.',
-        craftText: 'From cutting the pattern to painting the edges, every step — down to the waxed-thread saddle stitch — passes through our İzmir workshop, one piece at a time.',
+        craftText: 'From cutting the pattern to burnishing the edges, every step — down to the waxed-thread saddle stitch — passes through our İzmir workshop, one piece at a time.',
         craftCta: 'Read Our Story', moodHandle: '@olymposleather', moodContact: 'Get in Touch',
         newsletterEyebrow: 'Join Our Newsletter', newsletterTitle: 'Be the first to hear about new collections',
         newsletterPlaceholder: 'Your email address', newsletterSubmit: 'Subscribe', newsletterToast: "You're subscribed — thank you.",
@@ -454,7 +454,7 @@ window.OLYMPOS_I18N = (() => {
       },
       shop: {
         eyebrow: 'All Products', title: 'Shop',
-        subtitle: 'Every piece is cut from a single hide, hand-stitched, and hand-painted at the edges. Because it’s natural leather, slight color variation can occur across the grain.',
+        subtitle: 'Every piece is cut from a single hide, hand-stitched, and hand-burnished at the edges. Because it’s natural leather, slight color variation can occur across the grain.',
         filterAll: 'All', filterKartlik: 'Cardholders', filterCuzdan: 'Wallets', filterGroupAria: 'Filter by category',
         sortAria: 'Sort', sortFeatured: 'Featured', sortPriceAsc: 'Price: Low to High', sortPriceDesc: 'Price: High to Low', sortName: 'Name: A–Z',
         resultCount: '{n} products'
@@ -464,7 +464,7 @@ window.OLYMPOS_I18N = (() => {
         heroText: 'Olympos carries the name of the ancient city on the shores of Antalya — for leatherwork that, like weathered stone, resists time.',
         originEyebrow: 'Beginning', originTitle: 'One name, two meanings.',
         originP1: 'Olympos is an ancient city on the Lycian coast, stretching from the foot of the mountain down to the sea. Its cut stones still stand today — every masterfully worked surface enduring despite the passage of time.',
-        originP2: 'We apply the same patience to leather: from cutting the pattern to stitching, to painting the edges — every step passes through human hands. We make pieces that carry the mark of a craftsman’s hand, not the speed of mass production.',
+        originP2: 'We apply the same patience to leather: from cutting the pattern to stitching, to burnishing the edges — every step passes through human hands. We make pieces that carry the mark of a craftsman’s hand, not the speed of mass production.',
         valuesEyebrow: 'Our Values', valuesTitle: 'What We Value',
         craftTitle: 'Handcraft', craftText: 'Every pattern is hand-cut, every seam hand-stitched with waxed thread. We don’t use machine stitching.',
         leatherTitle: 'Selected Leather', leatherText: 'We use only full-grain 100% cowhide — durable, breathable, and it only gets better with age.',
@@ -472,7 +472,7 @@ window.OLYMPOS_I18N = (() => {
         processQuote: '“A cardholder doesn’t leave our hands based on how many minutes it took, but on how many years it will be carried.”',
         cutTitle: 'Cutting', cutText: 'Every pattern is hand-selected and cut from the finest region of the hide.',
         stitchTitle: 'Stitching', stitchText: 'Waxed-thread stitching with the saddle-stitch technique, sewn back and forth with two needles.',
-        edgeTitle: 'Edges', edgeText: 'Edges are sanded, hand-painted, and burnished smooth.',
+        edgeTitle: 'Edges', edgeText: 'Edges are sanded, then burnished smooth by hand with a clear cream, without paint.',
         checkTitle: 'Inspection', checkText: 'Every piece is individually inspected by hand before it ships.',
         ctaEyebrow: 'Collection', ctaTitle: 'Get to know it by holding it', ctaButton: 'Go to the Shop'
       },
@@ -489,7 +489,7 @@ window.OLYMPOS_I18N = (() => {
       faq: {
         eyebrow: 'Help', title: 'Frequently Asked Questions', subtitle: 'The most common questions about materials, shipping, returns, and care.',
         q1: 'What materials are your products made from, and how?',
-        a1: 'Every piece is hand-cut from a single hide of 100% cowhide. The pattern is hand-cut, edges hand-painted and burnished; seams are hand-stitched with waxed thread using the saddle-stitch technique. Because it’s natural leather, slight variations in grain and tone can occur — not a flaw, but a signature of the hide.',
+        a1: 'Every piece is hand-cut from a single hide of 100% cowhide. The pattern is hand-cut, edges burnished by hand with a clear cream, not painted; seams are hand-stitched with waxed thread using the saddle-stitch technique. Because it’s natural leather, slight variations in grain and tone can occur — not a flaw, but a signature of the hide.',
         q2: 'How long does shipping take?', a2: 'Orders ship within 2-4 business days. Shipping cost is calculated and shown at checkout.',
         q3: 'Do I have a right to return?', a3: 'Unused items can be returned within 14 days of delivery.',
         q4: 'How should I care for my leather goods?', a4: 'Keep away from water and direct sunlight. Wipe with a soft, dry cloth and apply a colorless leather conditioner every 3-6 months. The patina that develops over time is the leather naturally maturing.',
@@ -702,7 +702,7 @@ window.OLYMPOS_I18N = (() => {
         addToCart: 'In den Warenkorb', viewProductAria: '{name} ansehen', imageAria: 'Bild {n}',
         material: 'Material', size: 'Größe', slots: 'Fächer', decreaseAria: 'Verringern', increaseAria: 'Erhöhen',
         stockNote: 'Auf Lager — Versand innerhalb von 2-4 Werktagen.',
-        detailTitle: 'Produktdetails', detailText: 'Das Schnittmuster wird von Hand geschnitten, die Kanten von Hand gefärbt und poliert. Die Nähte werden mit gewachstem Faden in Sattlernaht-Technik von Hand genäht. Da es sich um Naturleder handelt, können leichte Unterschiede in Maserung und Farbton auftreten — kein Makel, sondern die Signatur des Leders.',
+        detailTitle: 'Produktdetails', detailText: 'Das Schnittmuster wird von Hand geschnitten, die Kanten ohne Farbe, mit klarer Creme von Hand poliert. Die Nähte werden mit gewachstem Faden in Sattlernaht-Technik von Hand genäht. Da es sich um Naturleder handelt, können leichte Unterschiede in Maserung und Farbton auftreten — kein Makel, sondern die Signatur des Leders.',
         careTitle: 'Pflegehinweise', careText: 'Vor Wasser und direkter Sonneneinstrahlung schützen. Mit einem weichen, trockenen Tuch abwischen und alle 3-6 Monate eine farblose Lederpflegecreme auftragen. Die mit der Zeit entstehende Patina ist die natürliche Reifung des Leders.',
         shippingTitle: 'Versand & Rückgabe', shippingText: 'Bestellungen werden innerhalb von 2-4 Werktagen versandt. Unbenutzte Artikel können innerhalb von 14 Tagen nach Lieferung zurückgegeben werden.',
         relatedEyebrow: 'Passt gut dazu', relatedTitle: 'Ähnliche Stücke'
@@ -714,7 +714,7 @@ window.OLYMPOS_I18N = (() => {
         trustHandstitch: 'Handgenäht & Geschnitten', trustMadeIn: 'Hergestellt in der Türkei', trustGift: 'Sorgfältige Geschenkverpackung',
         featuredEyebrow: 'Kollektion', featuredTitle: 'Ausgewählte Stücke', allProducts: 'Alle Produkte',
         craftEyebrow: 'Aus der Werkstatt', craftTitleHtml: 'Jede Naht,<br>von Hand gesetzt.',
-        craftText: 'Vom Zuschnitt des Musters bis zur Kantenfärbung — jeder Schritt, bis hin zur Sattlernaht mit gewachstem Faden, durchläuft unsere Werkstatt in İzmir, Stück für Stück.',
+        craftText: 'Vom Zuschnitt des Musters bis zur Kantenpolitur — jeder Schritt, bis hin zur Sattlernaht mit gewachstem Faden, durchläuft unsere Werkstatt in İzmir, Stück für Stück.',
         craftCta: 'Unsere Geschichte lesen', moodHandle: '@olymposleather', moodContact: 'Kontakt',
         newsletterEyebrow: 'Newsletter abonnieren', newsletterTitle: 'Erfahren Sie als Erste von neuen Kollektionen',
         newsletterPlaceholder: 'Ihre E-Mail-Adresse', newsletterSubmit: 'Abonnieren', newsletterToast: 'Sie sind angemeldet — vielen Dank.',
@@ -722,7 +722,7 @@ window.OLYMPOS_I18N = (() => {
       },
       shop: {
         eyebrow: 'Alle Produkte', title: 'Shop',
-        subtitle: 'Jedes Stück wird aus einer einzigen Haut geschnitten, von Hand genäht und an den Kanten von Hand gefärbt. Da es sich um Naturleder handelt, können leichte Farbunterschiede in der Maserung auftreten.',
+        subtitle: 'Jedes Stück wird aus einer einzigen Haut geschnitten, von Hand genäht und an den Kanten von Hand poliert. Da es sich um Naturleder handelt, können leichte Farbunterschiede in der Maserung auftreten.',
         filterAll: 'Alle', filterKartlik: 'Kartenetuis', filterCuzdan: 'Geldbörsen', filterGroupAria: 'Nach Kategorie filtern',
         sortAria: 'Sortieren', sortFeatured: 'Empfohlen', sortPriceAsc: 'Preis: Aufsteigend', sortPriceDesc: 'Preis: Absteigend', sortName: 'Name: A–Z',
         resultCount: '{n} Produkte'
@@ -732,7 +732,7 @@ window.OLYMPOS_I18N = (() => {
         heroText: 'Olympos trägt den Namen der antiken Stadt an der Küste von Antalya — für eine Lederverarbeitung, die wie verwitterter Stein der Zeit trotzt.',
         originEyebrow: 'Anfang', originTitle: 'Ein Name, zwei Bedeutungen.',
         originP1: 'Olympos ist eine antike Stadt an der lykischen Küste, die sich vom Fuß des Berges bis zum Meer erstreckt. Ihre behauenen Steine stehen noch heute — jede meisterhaft bearbeitete Oberfläche besteht trotz der Zeit fort.',
-        originP2: 'Dieselbe Geduld wenden wir beim Leder an: vom Zuschnitt des Musters über die Naht bis zur Kantenfärbung geht jeder Schritt durch Menschenhand. Wir fertigen Stücke, die die Spur einer Handwerkerhand tragen — nicht das Tempo der Massenproduktion.',
+        originP2: 'Dieselbe Geduld wenden wir beim Leder an: vom Zuschnitt des Musters über die Naht bis zur Kantenpolitur geht jeder Schritt durch Menschenhand. Wir fertigen Stücke, die die Spur einer Handwerkerhand tragen — nicht das Tempo der Massenproduktion.',
         valuesEyebrow: 'Unsere Werte', valuesTitle: 'Worauf wir Wert legen',
         craftTitle: 'Handarbeit', craftText: 'Jedes Schnittmuster wird von Hand geschnitten, jede Naht von Hand mit gewachstem Faden genäht. Wir verwenden keine Maschinennähte.',
         leatherTitle: 'Ausgewähltes Leder', leatherText: 'Wir verwenden ausschließlich Full-Grain 100% Rindsleder — strapazierfähig, atmungsaktiv und mit der Zeit immer schöner.',
@@ -740,7 +740,7 @@ window.OLYMPOS_I18N = (() => {
         processQuote: '„Ein Kartenetui verlässt unsere Hände nicht danach, wie viele Minuten es gedauert hat, sondern danach, wie viele Jahre es getragen werden wird.“',
         cutTitle: 'Zuschnitt', cutText: 'Jedes Schnittmuster wird von Hand aus dem hochwertigsten Bereich der Haut ausgewählt und geschnitten.',
         stitchTitle: 'Naht', stitchText: 'Sattlernaht-Technik mit gewachstem Faden, mit zwei Nadeln gegeneinander genäht.',
-        edgeTitle: 'Kante', edgeText: 'Kanten werden geschliffen, von Hand gefärbt und glatt poliert.',
+        edgeTitle: 'Kante', edgeText: 'Kanten werden geschliffen und ohne Farbe, mit klarer Creme von Hand glatt poliert.',
         checkTitle: 'Kontrolle', checkText: 'Jedes Stück wird vor dem Versand einzeln von Hand geprüft.',
         ctaEyebrow: 'Kollektion', ctaTitle: 'Lernen Sie es kennen, indem Sie es tragen', ctaButton: 'Zum Shop'
       },
@@ -757,7 +757,7 @@ window.OLYMPOS_I18N = (() => {
       faq: {
         eyebrow: 'Hilfe', title: 'Häufig gestellte Fragen', subtitle: 'Die häufigsten Fragen zu Material, Versand, Rückgabe und Pflege.',
         q1: 'Aus welchem Material werden Ihre Produkte hergestellt, und wie?',
-        a1: 'Jedes Stück wird von Hand aus einer einzigen Haut aus 100% Rindsleder geschnitten. Das Schnittmuster wird von Hand geschnitten, die Kanten von Hand gefärbt und poliert; die Nähte werden mit gewachstem Faden in Sattlernaht-Technik genäht. Da es sich um Naturleder handelt, können leichte Unterschiede in Maserung und Farbton auftreten — kein Makel, sondern die Signatur des Leders.',
+        a1: 'Jedes Stück wird von Hand aus einer einzigen Haut aus 100% Rindsleder geschnitten. Das Schnittmuster wird von Hand geschnitten, die Kanten ohne Farbe, mit klarer Creme von Hand poliert; die Nähte werden mit gewachstem Faden in Sattlernaht-Technik genäht. Da es sich um Naturleder handelt, können leichte Unterschiede in Maserung und Farbton auftreten — kein Makel, sondern die Signatur des Leders.',
         q2: 'Wie lange dauert der Versand?', a2: 'Bestellungen werden innerhalb von 2-4 Werktagen versandt. Die Versandkosten werden an der Kasse berechnet und angezeigt.',
         q3: 'Habe ich ein Rückgaberecht?', a3: 'Unbenutzte Artikel können innerhalb von 14 Tagen nach Lieferung zurückgegeben werden.',
         q4: 'Wie sollte ich meine Lederprodukte pflegen?', a4: 'Vor Wasser und direkter Sonneneinstrahlung schützen. Mit einem weichen, trockenen Tuch abwischen und alle 3-6 Monate eine farblose Lederpflegecreme auftragen. Die mit der Zeit entstehende Patina ist die natürliche Reifung des Leders.',
