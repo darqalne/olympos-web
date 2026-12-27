@@ -214,6 +214,15 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   transition: border-color 0.4s ease, box-shadow 0.4s ease;
 }
 .site-header.scrolled { border-color: var(--line); box-shadow: 0 8px 24px -18px rgba(36,24,17,0.4); }
+/* phones: the logo gives way before the buttons do. It keeps its size
+   where there is room and only shrinks (in proportion) on narrow
+   screens, so the menu button is never pushed over the edge. */
+@media (max-width: 639px) {
+  .site-header > div { gap: 0.5rem; }
+  .site-header a.shrink-0 { flex-shrink: 1; min-width: 0; }
+  .site-header a.shrink-0 img { height: auto; max-height: 2.25rem; max-width: 100%; }
+  .site-header a.shrink-0 + nav + div { flex-shrink: 0; }
+}
 
 .nav-link {
   position: relative;
